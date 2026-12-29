@@ -1,6 +1,7 @@
 # Homebrew tap of Diavolezza
 
     brew tap diavolezza/tap
+    brew trust diavolezza/tap
     brew install --cask wortuhr
     brew install --cask osxappupdater
 
