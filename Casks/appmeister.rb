@@ -1,6 +1,6 @@
 cask "appmeister" do
-  version "0.4.0"
-  sha256 "6919a22751adbd87755dd0d657e9c020685625b58f00e65871926f03eef3d91c"
+  version "0.4.1"
+  sha256 "2f48411f6c5f3aa3b71283499e05e4ff4bcc8554164dfc0386648a9dc80a89ad"
 
   url "https://github.com/Diavolezza/Appmeister/releases/download/v#{version}/Appmeister-#{version}.zip"
   name "Appmeister"
